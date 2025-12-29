@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dashboard.css">
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<div class="container-fluid">
+    <!-- sidebar  -->
+    <aside>
+        <h1 class="fw-bold">Admin Hub✨</h1>
+        <div class="options">
+            <a class="active" href="./dashboard.html">Dashboard</a>
+            <a href="./categories.html">Categories</a>
+            <a href="./products.html">Products</a>
+            <a href="./order.html">Orders</a>
+            <a href="./users.html">Users</a>
+        </div>
+        <div class="logout">
+            <button id="logoutBtb">Logout</button>
+        </div>
+    </aside>
+    <div class="body">
+    <h1 class="text-white fw-bold p-4">Dashboard Overview</h1>
+    <div class="row container">
+        <div class="col col-xl-4 col-lg-4 col-md-4 col-sm-6 col-12 mb-4 p-2">
+            <div class="card">
+                <p class="grey">Total Users</p>
+                <h2 class="text-white fw-bold">0</h2>
+            </div>
+        </div>
+          <div class="col col-xl-4 col-lg-4 col-md-4 col-sm-6 col-12 mb-4 p-2">
+            <div class="card">
+                <p class="grey">Categories</p>
+                <h2 class="text-white fw-bold">0</h2>
+            </div>
+        </div>
+          <div class="col col-xl-4 col-lg-4 col-md-4 col-sm-6 col-12 mb-4 p-2">
+            <div class="card">
+                <p class="grey">Products</p>
+                <h2 class="text-white fw-bold">0</h2>
+            </div>
+        </div>
+          <div class="col col-xl-4 col-lg-4 col-md-4 col-sm-6 col-12 mb-4 p-2">
+            <div class="card">
+                <p class="grey">Total Orders</p>
+                <h2 class="text-white fw-bold">0</h2>
+            </div>
+        </div>
+    </div>
+    </div>
+</div>
+
+    
+
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-database-compat.js"></script>
+<script>
+    const firebaseConfig = {
+    apiKey: "AIzaSyAgWEfuN8gh1FvDIDKwiQEz99yeb10AG3o",
+    authDomain: "ecom-web-9e06e.firebaseapp.com",
+    projectId: "ecom-web-9e06e",
+    storageBucket: "ecom-web-9e06e.firebasestorage.app",
+    messagingSenderId: "144239349498",
+    appId: "1:144239349498:web:16f02dcdb0adee388d4343"
+  };
+  firebase.initializeApp(firebaseConfig);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>    
+</body>
+</html>
